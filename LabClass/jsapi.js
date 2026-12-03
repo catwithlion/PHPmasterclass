@@ -68,7 +68,7 @@ const userList=document.getElementById("userList");
     console.log(error)
  }
         
-finally{
-    spinner.style.desplay="none";
+finally{//why it is not facing of the spinner>
+    spinner.style.display="none";
 }
 }
