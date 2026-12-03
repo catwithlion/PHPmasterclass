@@ -47,11 +47,11 @@ async function getData(){
 throw new Error("API error");
         }
         new promise((resolve)=>setTimeout(resolve,5000));
-        const 
-
-
-
         
+
+
+
+
     } catch (error) {
         console.log(error)
     }finally{
