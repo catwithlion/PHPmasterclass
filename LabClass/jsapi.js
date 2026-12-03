@@ -19,5 +19,42 @@ promise.then( data=>{
 fetch("https://jsonplaceholder.typicode.com/users")
 .then(res=>res.json())
 .then(data=>{
-    console.log(data)
+           const userList=document.getElementById("userList");
+    //TODO to chnage the table id to userList
+    data.forEach(user=> {
+ 
+        const row=document.createElement("tr");
+        row.innerHTML=`<td>${user.name}</td>
+                       <td>${user.id}</td>
+                       <td>${user.address.street}</td>
+                       <td>${user.address.geo.lat}</td>`;
+                       userList.appendChild(row);
+    });
+
 }).catch(error=>console.log(error));
+
+
+
+
+
+
+
+
+async function getData(){
+    try {
+        const response= await fetch("https://jsonplaceholder.typicode.com/users");
+        if (!response.ok){
+throw new Error("API error");
+        }
+        new promise((resolve)=>setTimeout(resolve,5000));
+        const 
+
+
+
+        
+    } catch (error) {
+        console.log(error)
+    }finally{
+    
+    }
+}
