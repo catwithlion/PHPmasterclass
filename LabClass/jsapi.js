@@ -16,3 +16,8 @@ promise.then( data=>{
     console.log(data.message);
     console.log(data.amount);
 }).catch(error=>console.log(error.message));
+fetch("https://jsonplaceholder.typicode.com/users")
+.then(res=>res.json())
+.then(data=>{
+    console.log(data)
+}).catch(error=>console.log(error));
