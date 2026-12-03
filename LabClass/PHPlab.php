@@ -1,6 +1,10 @@
 <?php
 function stInfo(){
-    $stname="Abeni";
-    $stid="0302";
-    $stemail="@gmail";
+    $name=" ";
+    $id=" ";
+    $email=" ";
+$num=0;#take up to 4 student
+  while($num<=4){
+
+  }
 }
