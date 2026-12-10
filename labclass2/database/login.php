@@ -6,6 +6,11 @@
     <title>Document</title>
 </head>
 <body>
-    <form action="./database"method="post" ></form>
+    <form action="login_test.php"method="post" ></form>
+    label for="">Username</label>
+    <input type="text" name="username"id ="username"   >
+    <label for="">Password</label>
+    <input type="password" name="password" id="password">
+
 </body>
 </html>
