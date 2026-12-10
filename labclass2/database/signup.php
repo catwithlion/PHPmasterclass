@@ -6,7 +6,7 @@
     <title>Document</title>
 </head>
 <body>
-    <form action="./database/signup_process.php" method="post" enctype="multipart/form-data" >
+    <form action="signup_process.php" method="post" enctype="multipart/form-data" >
 <label for="">Full name</label>
 <input type="text" name="fullname">
 <label for="">Email</label>
@@ -17,7 +17,7 @@
 <input type="file" name="profilepicture">
 
 
-<button type="submit">Submit</button>
+<button type="signup">sign up</button>
     </form>
 
 </body>
