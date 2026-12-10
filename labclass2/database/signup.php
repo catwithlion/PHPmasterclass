@@ -38,6 +38,8 @@
 <input type="text" name="username">
 <label for="">Profile Picture</label>
 <input type="file" name="profilepicture">
+<label for="password">password</label>
+<input type="password" name="password"id="password">
 
 
 <button type="signup">sign up</button>
