@@ -16,6 +16,8 @@
 <label for="">Profile Picture</label>
 <input type="file" name="profilepicture">
 
+
+<button type="submit">Submit</button>
     </form>
 
 </body>

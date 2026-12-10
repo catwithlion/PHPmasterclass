@@ -8,7 +8,7 @@ $imagename=$_FILES['profilepicture']['name'];
 $created_date = date('Y-m-d H:i:s');
 try{
     
-    $insertSQL="INSERT INTO user(fullname,email,username,password,profpicId,created_date)
+    $insertSQL="INSERT INTO usertable(fullname,email,username,password,profpicId,created_date)
     VALUES(:name,:email,:username,:password,:profpicId,:created_date)";
     $stmt = $dbconnection->prepare($insertSQL);
     $stmt->bindParam(':name',$fullname);
