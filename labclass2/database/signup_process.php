@@ -1,6 +1,6 @@
 <?php
 include 'dbconnection.php';
-
+session_start();
 if($_SERVER['REQUEST_METHOD'] === 'POST'){
     $fullname = $_POST['fullname'];
 $email=$_POST['email'];
@@ -21,8 +21,11 @@ try{
     $stmt->bindParam(':profpicId',$imagename);
     $stmt->bindParam(':created_date', $created_date);
     $stmt->execute();
-    echo "user registration successful";
+    $_SESSION['message']="user registration successful";
+    header("Location: signup.php");
+
 } 
+    
 catch (PDOException $error) {
     echo "Error: " . $error->getMessage();
 }
