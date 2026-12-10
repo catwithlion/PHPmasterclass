@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+<?php
+include 'header.php';
+=======
 
 <!DOCTYPE html>
 <html>
@@ -17,3 +21,4 @@
     <script src="script.js"></script>
 </body>
 </html>
+>>>>>>> origin/master
