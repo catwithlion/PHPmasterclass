@@ -7,7 +7,7 @@ $email=$_POST['email'];
 $username=$_POST['username'];
 $imagename=$_FILES['profilepicture']['name'];
 $created_date = date('Y-m-d H:i:s');
-
+$password=$_POST['password'];
  echo "the sign up started ";
 try{
    
