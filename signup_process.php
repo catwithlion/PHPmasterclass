@@ -17,7 +17,8 @@ try{
     $stmt->bindParam(':name',$fullname);
     $stmt->bindParam(':email',$email);  
     $stmt->bindParam(':username',$username);
-    $stmt->bindParam(':password',$password);
+    $hashedPassword = password_hash($password, PASSWORD_DEFAULT);
+    $stmt->bindParam(':password', $hashedPassword);
     $stmt->bindParam(':profpicId',$imagename);
     $stmt->bindParam(':created_date', $created_date);
     $stmt->execute();
