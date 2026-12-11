@@ -1,7 +1,7 @@
 <?php
 include 'dbconnection.php';
 session_start();
-if($_SERVER['REQUEST_METHOD'] === 'POST'){
+if($_SERVER['REQUEST_METHOD']=== 'POST'){
     $fullname = $_POST['fullname'];
 $email=$_POST['email'];
 $username=$_POST['username'];
