@@ -12,18 +12,19 @@
 <nav class="navbar navbar-light bg-light">
   <div class="container-fluid">
     <a class="navbar-brand" href="#">
-      <img src="/docs/5.0/assets/brand/bootstrap-logo.svg" alt="" width="30" height="24" class="d-inline-block align-text-top">
-      Bootstrap
+
+     my App
     </a>
-
-  
-
   </div>
 </nav>
+
  <div class="d-flex justify-content-end">
 <h4>welcome ,username</h4>
 <img src="" alt="user image" width="20">
-   </div>
+   
+</div>//header pannel
+</div>
+
    <div class="sidebar">
 <ul class="nav flex-column">
   <li class="nav-item">
@@ -42,5 +43,4 @@
 </ul>
    </div>
 
-</div>
 
